@@ -4,6 +4,12 @@ plugins {
 
 group = "org.example"
 version = "1.0-SNAPSHOT"
+java {
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(17))
+        vendor.set(JvmVendorSpec.ADOPTIUM)
+    }
+}
 
 repositories {
     mavenCentral()
